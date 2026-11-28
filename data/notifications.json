@@ -1,0 +1,34 @@
+{
+  "notifications": {
+    "space:D::critical": {
+      "id": "space:D::critical",
+      "source": "Hubble",
+      "severity": "critical",
+      "title": "D: · kevés szabad hely",
+      "message": "Csak 16 GB szabad (2%).",
+      "tip": "Szabadíts fel helyet.",
+      "diskNo": 0,
+      "createdAt": "2026-11-28T20:21:04.997Z",
+      "firstSeen": "2026-11-23T19:01:40.032Z",
+      "lastSeen": "2026-11-28T20:21:05.002Z",
+      "status": "unread",
+      "readAt": null,
+      "dismissedAt": null
+    },
+    "space:E::critical": {
+      "id": "space:E::critical",
+      "source": "Hubble",
+      "severity": "critical",
+      "title": "E: · kevés szabad hely",
+      "message": "Csak 5.8 GB szabad (1%).",
+      "tip": "Szabadíts fel helyet.",
+      "diskNo": 1,
+      "createdAt": "2026-11-28T20:21:04.997Z",
+      "firstSeen": "2026-11-23T19:01:40.032Z",
+      "lastSeen": "2026-11-28T20:21:05.002Z",
+      "status": "unread",
+      "readAt": null,
+      "dismissedAt": null
+    }
+  }
+}

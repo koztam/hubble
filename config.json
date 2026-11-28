@@ -1,0 +1,1 @@
+{"port":8787,"hdsentinelXmlPath":"C:\\Hubble\\data\\HDSentinel.xml","weatherJsonPath":"C:\\Hubble\\data\\weather.json","refreshSeconds":300,"links":{"uptimeKuma":"http://localhost:3001","homeAssistant":"http://homeassistant.local:8123","camera":""},"weather":{"location":"Szeged"}}
